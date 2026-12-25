@@ -1,2 +1,153 @@
 # AROT-BUDGET-PRO
 Personal Finance Management &amp; 3-Month Financial Forecasting Mobile Application.
+Personal Finance Management & 3-Month Financial Forecasting
+
+AROT BUDGET PRO is a mobile financial management application designed to help individuals monitor their financial situation, manage daily transactions, control debts and receivables, and anticipate their future financial position.
+
+Beyond traditional budget tracking, the application introduces a financial forecasting approach that helps users estimate their financial situation over the next three months.
+
+🎯 Project Objectives
+
+Centralize personal financial information.
+
+Monitor income and expenses.
+
+Manage debts and receivables.
+
+Analyze financial performance.
+
+Forecast future cash flow.
+
+Anticipate potential financial difficulties.
+
+Support informed financial decision-making.
+
+🚀 Core Features
+
+1. Personal Financial Dashboard
+
+Total income.
+
+Total expenses.
+
+Available balance.
+
+Outstanding debts.
+
+Outstanding receivables.
+
+Financial performance indicators.
+
+Interactive financial charts.
+
+2. Income Management
+
+Record income transactions.
+
+Categorize revenue sources.
+
+Track income history.
+
+Analyze monthly income trends.
+
+3. Expense Management
+
+Record daily expenses.
+
+Organize expenses by category.
+
+Monitor spending patterns.
+
+Identify major expense categories.
+
+Compare actual spending with budget targets.
+
+4. Receivables Management
+
+Record money owed by other people.
+
+Track debtors.
+
+Monitor repayment schedules.
+
+Identify overdue receivables.
+
+Track outstanding amounts.
+
+5. Debt Management
+
+Record financial obligations.
+
+Track creditors.
+
+Monitor repayment deadlines.
+
+Record partial and full repayments.
+
+Analyze outstanding liabilities.
+
+🔮 6. Three-Month Financial Forecasting
+
+One of the key features of AROT BUDGET PRO is its forward-looking financial analysis.
+
+The application estimates the user's financial position over the next three months based on historical transactions, expected income, recurring expenses, scheduled repayments, debts and receivables.
+
+Forecasting indicators:
+
+Projected monthly income.
+
+Estimated monthly expenses.
+
+Expected cash inflows.
+
+Expected cash outflows.
+
+Projected available balance.
+
+Expected debt and receivables evolution.
+
+Potential cash flow shortages.
+
+Forecasting horizon:
+
+Month 1: Short-term financial outlook.
+
+Month 2: Medium-term budget projection.
+
+Month 3: Financial position anticipation.
+
+Financial Decision Support
+
+The forecasting module aims to help users:
+
+Anticipate financial difficulties.
+
+Identify future cash shortages.
+
+Plan upcoming expenses.
+
+Prepare debt repayments.
+
+Improve savings capacity.
+
+Make better financial decisions.
+
+Forecasts are estimates based on available data and assumptions, not guaranteed financial outcomes.
+
+📊 Financial Intelligence
+
+AROT BUDGET PRO combines financial management principles with digital technology to transform transaction data into useful financial indicators.
+
+Its approach includes:
+
+Financial data centralization.
+
+Cash flow analysis.
+
+Budget monitoring.
+
+Debt and receivables tracking.
+
+Predictive financial analysis.
+
+Decision support.
