@@ -157,3 +157,21 @@ Debt and receivables tracking.
 Predictive financial analysis.
 
 Decision support.
+
+
+## 📱 Application Screenshots
+
+### 1. Financial Dashboard
+![Dashboard](screenshots/02-financial-dashboard.png)
+
+### 2. Transactions Management
+![Transactions](screenshots/03-transactions.webp)
+
+### 3. Budget Forecasting
+![Forecast](screenshots/04-budget-forecast.webp)
+
+### 4. Financial Position
+![Financial Position](screenshots/05-financial-position.webp)
+
+### 5. Debts and Receivables
+![Debts](screenshots/06-debts-receivables.webp)
