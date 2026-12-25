@@ -175,3 +175,82 @@ Decision support.
 
 ### 5. Debts and Receivables
 ![Debts](screenshots/06-debts-receivables.png)
+
+## 🏗️ Technology & Product Architecture
+
+AROT BUDGET PRO is built using modern Android development technologies and a hybrid data management approach.
+
+### Technology Stack
+
+| Component | Technology |
+|---|---|
+| Mobile Platform | Android |
+| Programming Language | Kotlin |
+| Local Database | SQLite |
+| Application Architecture | Hybrid Offline / Online |
+| User Interface | Native Android UI |
+| Financial Data Management | Structured Financial Records |
+
+### Hybrid Architecture
+
+The application combines local data storage with online connectivity to provide a flexible financial management experience.
+
+**1. Local Data Management**
+- SQLite database for local financial records.
+- Local access to stored financial information.
+- Transaction management and historical records.
+
+**2. Online Connectivity**
+- Connectivity-dependent application services.
+- Online access to supported features.
+- Hybrid operation depending on network availability.
+
+**3. Financial Intelligence Layer**
+- Income and expense analysis.
+- Monthly financial balance calculations.
+- Debt and receivables monitoring.
+- Budget forecasting.
+- Three-month financial projections.
+
+### Application Architecture Overview
+
+```text
+       AROT BUDGET PRO
+              |
+      Android Application
+              |
+       Kotlin Application
+              |
+    Financial Management Layer
+              |
+    +---------+----------+
+    |                    |
+ Local SQLite       Online Services
+    |                    |
+    +---------+----------+
+              |
+      Financial Analysis
+              |
+      Budget Forecasting
+              |
+      3-Month Projection
+```
+
+### Key Technical Capabilities
+
+- Native Android application development.
+- Local financial data management.
+- Hybrid application operation.
+- Financial calculations and reporting.
+- Budget monitoring and forecasting.
+- Personal financial decision support.
+
+### Privacy & Data Management
+
+The application is designed around local financial data management, with online connectivity supporting its hybrid operating model.
+
+The implementation details of data synchronization and online services remain proprietary.
+
+---
+
+**AROT BUDGET PRO — Financial Management Meets Digital Innovation.**
