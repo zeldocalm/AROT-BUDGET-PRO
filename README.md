@@ -1,4 +1,10 @@
 # AROT-BUDGET-PRO
+<p align="center">
+  <img src="assets/rot-budget-pro-cover.png"
+       width="100%"
+       alt="AROT Budget Pro - Personal Finance Management">
+</p>
+
 Personal Finance Management &amp; 3-Month Financial Forecasting Mobile Application.
 Personal Finance Management & 3-Month Financial Forecasting
 
